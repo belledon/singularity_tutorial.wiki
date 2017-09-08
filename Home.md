@@ -70,7 +70,7 @@ The path `<container folder>` leads to the path where you would like to keep you
 
 ### Babies and Bootstraps
 
-![ZoomZoom](https://github.com/belledon/singularity_tutorial/edit/master/images/babies_and_bootstraps.png)
+![ZoomZoom](https://github.com/belledon/singularity_tutorial/edit/master/images/babies_and_bootstraps.png?raw=true)
 
 
 Now that we have `singularity` installed in our system (you can test this by running `singularity --version`), we can now get started with making our first container.
