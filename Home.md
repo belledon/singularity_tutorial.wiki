@@ -4,7 +4,7 @@ Looking for independence? Tired of waiting for your hpc admins to installed the 
 
 Well you've come to the right place (maybe). This tutorial assumes you have minimal knowledge of HPCs or containers and you just want to treat your cluster as a much more expensive (unix) PC. 
 
-Special thanks to the Singularity team who gave birth to this amazing creation.
+Special thanks to the [Singularity](http://singularity.lbl.gov/about) team who gave birth to this amazing creation.
 
 ## Introduction
 
