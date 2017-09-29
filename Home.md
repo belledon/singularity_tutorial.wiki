@@ -66,14 +66,14 @@ Follow the installation instructions from their [website](sing_website). I would
 For Mac users, the **VM** `vagrant` is required.  I would recommend `Option 1` that uses the Singularity team's virtual box.  However, I would make one edit in the `VagrantFile`:
 > Un-comment line 40 and include `config.vm.synced_folder "<container folder>", "/vagrant_data"`
 
-The path `<container folder>` leads to the path where you would like to keep your containers. This edit allows `vagrant` to bind that path to `/vagrant_data` with the VM.
+The path `<container folder>` is the path on your local system (from now on referred to as host) where you have your containers. This edit allows `vagrant` to bind that path from your host to `/vagrant_data` within the VM.
 
 ### Babies and Bootstraps
 
 ![ZoomZoom](https://github.com/belledon/singularity_tutorial/blob/master/images/babies_and_bootstraps.png?raw=true)
 
 
-Now that we have `singularity` installed in our system (you can test this by running `singularity --version`), we can now get started with making our first container.
+Now that we have `singularity` installed (you can test this by running `singularity --version`), we can now get started with making our first container.
 
 This is were we should go back to the first commandment:
 > When you are modifying a container, you must treat it as a computer independent of your host
